@@ -1,0 +1,28 @@
+# --- Environnement virtuel ---
+bin/
+lib/
+lib64/
+pyvenv.cfg
+include/
+share/
+venv/
+.env/
+.venv/
+
+# --- Fichiers Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Logs ---
+*.log
+
+# --- Fichiers d’éditeur ---
+# VS Code
+.vscode/
+# PyCharm
+.idea/
+
+# --- Autres fichiers indésirables ---
+.DS_Store
